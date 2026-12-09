@@ -17,7 +17,7 @@ Pour en ajouter une : copiez une ligne, collez-la en dessous (sans oublier la vi
 
 ## 3. Remplacer les images et le logo
 - **Photos des machines** : mettez vos photos dans `assets/img/` en gardant **exactement le même nom** que le placeholder (ex. `pelle-hydraulique.webp`). Taille conseillée : 800 × 600 px, format WebP, moins de 80 Ko. Pour une nouvelle machine, indiquez le nom du fichier dans le champ `image`.
-- **Image de partage** (`assets/img/og.webp`) : 1200 × 630 px. Après la mise en ligne, mettez l’adresse complète du site dans la balise `og:image` de chaque page.
+- **Image de partage** (`assets/img/og.jpg`) : 1200 × 630 px. Après la mise en ligne, mettez l’adresse complète du site dans la balise `og:image` de chaque page.
 - **Logo** : remplacez `assets/logo.svg` par le logo officiel. S’il est en PNG, déposez-le dans `assets/` puis changez `LOGO = 'assets/logo.svg'` en haut de `js/main.js`. Remplacez aussi `assets/favicon.svg` (petite icône de l’onglet).
 
 ## 4. Compléter les informations manquantes
@@ -45,5 +45,5 @@ Les photos viennent de Wikimedia Commons, uniquement sous licence libre. Les aut
 - **Noix** (`noix.html`) : le catalogue est dans `js/noix.js` (karité, cajou, coco et palmiste).
 - **Photos agricoles et noix** : lancez `python3 telecharger_images_agricoles.py` pour télécharger les images des deux catalogues et leurs en-têtes. Pour une seule image, ajoutez son nom (ex. `python3 telecharger_images_agricoles.py arachide`). Le script demande Pillow (`python3 -m pip install pillow`) et utilise l’adresse de contact configurée dans `telecharger_images.py`. Sur Mac, si Python signale une erreur de certificat SSL, lancez `Install Certificates.command` depuis le dossier Python. Les crédits Wikimedia sont conservés dans `js/credits.js`.
 - **Autres photos** : `python3 telecharger_images.py` télécharge les images du diaporama, de l’or et des engins. Pour un groupe : `python3 telecharger_images.py hero` ; pour une seule : `python3 telecharger_images.py bulldozer`.
-- **Accueil** : le diaporama utilise `hero-accueil-1/2/3.webp`. Les pages Or et Engins ont leur image d’en-tête (`hero-or`, `hero-engins`). Les pages Produits agricoles et Noix utilisent `hero-produits-agricoles` et `hero-noix`. La page Or a aussi un emplacement `or-image.webp`.
+- **Accueil** : le diaporama utilise `hero-accueil-1.webp`, `hero-accueil-bf2.jpeg` et `hero-accueil-bf1.jpeg`. Les pages Or et Engins ont leur image d’en-tête (`hero-or`, `hero-engins`). Les pages Produits agricoles et Noix utilisent `hero-produits-agricoles` et `hero-noix`. La page Or a aussi un emplacement `or-image.webp`.
 - **Couleurs vives** : modifiez `--vif-or`, `--vif-orange`, `--vif-vert` au début de `css/style.css`.

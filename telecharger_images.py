@@ -30,11 +30,8 @@ HERO = (1600, 900, 120)   # images d'en-tête et diaporama
 # Pour changer une image, modifiez ses mots-clés (en anglais : plus précis) et relancez pour elle seule.
 MACHINES = {
     "hero-accueil-1": ("Diaporama accueil : or", HERO, ["gold nuggets", "native gold", "gold dust"]),
-    "hero-accueil-2": ("Diaporama accueil : engins", HERO, ["open pit mine machinery", "mining haul truck", "mining excavator"]),
-    "hero-accueil-3": ("Diaporama accueil : céréales", HERO, ["millet field Africa", "sorghum field", "millet harvest"]),
     "hero-or": ("En-tête page Or", HERO, ["gold bars", "gold bullion", "gold ingots"]),
     "hero-engins": ("En-tête page Engins", HERO, ["bulldozer construction site", "hydraulic excavator working", "quarry machinery"]),
-    "hero-cereales": ("En-tête page Céréales", HERO, ["sorghum harvest", "grain field Burkina Faso", "cereal crop field Africa"]),
     "or-image": ("Photo d’or (page Or)", CARTE, ["gold nugget", "alluvial gold", "gold ore"]),
     "pelle-hydraulique": ("Pelle hydraulique", CARTE, ["hydraulic excavator", "crawler excavator"]),
     "chargeuse": ("Chargeuse", CARTE, ["wheel loader", "front end loader"]),
