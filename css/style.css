@@ -29,7 +29,7 @@ p{margin:0 0 1em}a{color:inherit}.mut{color:var(--mut)}
 .nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600;padding-inline:.6rem;border-radius:8px}
 .nav a[aria-current=page],.nav a:hover{color:var(--or)}
 .h-wa{display:none}
-@media(min-width:1100px){.burger{display:none}.nav{display:flex;position:static;flex-direction:row;padding:0;border:0;background:none;gap:.4rem}.h-wa{display:inline-flex}}
+@media(min-width:1100px){.burger{display:none}.nav{display:flex;position:static;flex-direction:row;padding:0;border:0;background:none;gap:0}.nav a{white-space:nowrap;font-size:.95rem;padding-inline:.5rem}.h-wa{display:inline-flex}}
 /* Icônes */
 svg.i{width:1.4em;height:1.4em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 svg.i.f{fill:currentColor;stroke:none}
@@ -68,7 +68,7 @@ svg.i.f{fill:currentColor;stroke:none}
 details{background:#fff;border-radius:var(--r);box-shadow:var(--ombre);margin-bottom:.8rem}
 summary{cursor:pointer;min-height:48px;padding:.9rem 1.2rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.5rem;color:var(--vert)}
-details[open] summary::after{content:"–"}details p{padding:0 1.2rem;margin:0 0 1.2rem}
+details[open] summary::after{content:"–"}details p{padding:0 1.2rem 1.2rem;margin:0}
 /* Formulaire */
 form{display:grid;gap:1rem}label{font-weight:600;display:grid;gap:.35rem}
 input,select,textarea{font:inherit;min-height:48px;padding:.6rem .8rem;border:2px solid #9d9a8c;border-radius:10px;width:100%;background:#fff;color:var(--txt)}

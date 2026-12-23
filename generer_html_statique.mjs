@@ -34,7 +34,7 @@ const wa = (m) => 'https://wa.me/' + C.WHATSAPP_NUMBER + '?text=' + encodeURICom
 const waAttrs = (m) => `href="${esc(wa(m))}" target="_blank" rel="noopener"`;
 
 /* Menu : la première entrée pointe vers « / » (et non index.html) pour éviter une page en double. */
-const PAGES = [['/', 'Accueil', 'index.html'], ['or.html', 'Or'], ['engins.html', 'Engins &amp; équipements'], ['produits-agricoles.html', 'Produits agricoles'], ['noix.html', 'Noix'], ['apropos.html', 'À propos'], ['contact.html', 'Contact']];
+const PAGES = [['/', 'Accueil', 'index.html'], ['or.html', 'Or'], ['engins.html', 'Engins &amp; équipements'], ['produits-agricoles.html', 'Produits agricoles'], ['noix.html', 'Noix'], ['questions.html', 'Questions'], ['apropos.html', 'À propos'], ['contact.html', 'Contact']];
 
 const entete = (fichier) => {
   const nav = PAGES.map(([href, nom, f]) => `<a href="${href}"${(f || href) === fichier ? ' aria-current="page"' : ''}>${nom}</a>`).join('');
