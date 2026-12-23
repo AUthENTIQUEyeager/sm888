@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sm888.vercel.app/sitemap.xml
+Sitemap: https://sm88bf.com/sitemap.xml

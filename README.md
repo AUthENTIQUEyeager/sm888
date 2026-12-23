@@ -1,6 +1,6 @@
 # Site SM888 — SAANÉM · LA MÉÉBO 888
 
-Site vitrine statique : pas de serveur, pas de base de données. Pour le voir, double-cliquez sur `index.html`.
+Site vitrine statique : pas de serveur, pas de base de données. Pour le voir sur l'ordinateur, lancez `npx serve .` dans le dossier puis ouvrez l'adresse affichée. En double-cliquant sur `index.html`, les liens vers l'accueil (`/`) ne fonctionnent pas.
 
 ## 1. Changer le numéro WhatsApp, les téléphones, l’adresse, l’e-mail
 Ouvrez `js/config.js` avec le Bloc-notes. Modifiez uniquement ce qui est entre guillemets :
@@ -23,8 +23,16 @@ Pour en ajouter une : copiez une ligne, collez-la en dessous (sans oublier la vi
 ## 4. Compléter les informations manquantes
 Rien n’a été inventé. Dans `or.html` et `apropos.html`, cherchez « À COMPLÉTER » : renseignez le numéro d’agrément, le RCCM, l’IFU, l’année de création, etc., puis supprimez le mot `hidden` de la liste concernée pour l’afficher.
 
-## 5. Menu, pied de page, boutons flottants
-Ils sont définis une seule fois dans `js/main.js` (section « En-tête, pied de page… ») et apparaissent sur toutes les pages.
+## 5. Menu, pied de page, catalogues : à régénérer après chaque modification
+Le menu, le pied de page, les boutons WhatsApp et les catalogues (engins, produits agricoles, noix, crédits photos) sont écrits **directement dans les pages HTML**, pour que Google puisse les lire. Ils sont définis une seule fois dans `generer_html_statique.mjs`, à partir des fichiers `js/config.js`, `js/catalogue.js`, `js/noix.js`, `js/produits-agricoles.js` et `js/credits.js`.
+
+**Après toute modification de ces fichiers**, lancez dans le dossier du site :
+
+```
+node generer_html_statique.mjs
+```
+
+Puis publiez les pages HTML modifiées. Sans cette étape, les changements n'apparaissent pas sur le site. Ne modifiez pas à la main ce qui se trouve entre les commentaires `<!-- debut:… -->` et `<!-- fin:… -->` : le script le réécrit.
 
 ## 6. Mettre le site en ligne
 1. Envoyez **tout le dossier** (pages, `css`, `js`, `assets`, `sitemap.xml`, `robots.txt`) chez un hébergeur statique : Netlify, Cloudflare Pages, GitHub Pages, ou un hébergement classique par FTP.
